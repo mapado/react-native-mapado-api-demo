@@ -7,7 +7,7 @@ type Props = {
 /**
  * A simple login button
  */
-export default function Login({ onLogin }: Props): JSX.Element {
+export default function Login({ onLogin }: Props): React.JSX.Element {
   return (
     <View>
       <Button

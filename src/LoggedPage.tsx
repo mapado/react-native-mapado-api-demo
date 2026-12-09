@@ -6,7 +6,7 @@ type Props = {
   onLogout: () => void;
 };
 
-export default function LoggedPage({ onLogout }) {
+export default function LoggedPage({ onLogout }: Props) {
   return (
     <View style={styles.container}>
       <UserWelcome />

@@ -38,12 +38,12 @@ export function useOauth2Flow(): Oauth2HookReturnType {
   console.log({ redirectUri });
 
   // For the demo to be simple, we store the access token in the App component.
-  // You probably don't want to do that in your application, but use a more robust and secured storage like Expo SecureStore https://docs.expo.dev/versions/v48.0.0/sdk/securestore/
+  // You probably don't want to do that in your application, but use a more robust and secured storage like Expo SecureStore https://docs.expo.dev/versions/latest/sdk/securestore/
   const [accessToken, setAccessToken] = useState<string | undefined>(undefined);
 
   // helper to logout our authenticated user
   const logout = () => {
-    setAccessToken(null);
+    setAccessToken(undefined);
   };
 
   // This is how Expo AuthSession handle oauth2 authentication for us.

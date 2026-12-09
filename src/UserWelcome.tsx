@@ -2,12 +2,19 @@ import { useEffect, useState } from "react";
 import { StyleSheet, Text } from "react-native";
 import { useAccessToken } from "./TokenContext";
 
+type User = {
+  "@id": string;
+  firstname: string;
+  lastname: string;
+  email: string;
+};
+
 /**
  * Fetch the current authenticated user and get its firstname and lastname
  */
-function useUser() {
+function useUser(): null | User {
   const accessToken = useAccessToken();
-  const [user, setUser] = useState(null);
+  const [user, setUser] = useState<null | User>(null);
 
   useEffect(() => {
     fetch(

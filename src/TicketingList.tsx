@@ -64,7 +64,7 @@ function useTicketingList(): null | TicketingCollection {
 /**
  * This component will display the 5 first ticketings of the contract that you defined in the .env file
  */
-export default function TicketingList(): JSX.Element | null {
+export default function TicketingList(): React.JSX.Element | null {
   const ticketingList = useTicketingList();
 
   if (!ticketingList) {

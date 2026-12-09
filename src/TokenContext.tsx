@@ -10,7 +10,7 @@ type Props = {
 export function TokenContextProvider({
   children,
   accessToken,
-}: Props): JSX.Element {
+}: Props): React.JSX.Element {
   return (
     <TokenContext.Provider value={accessToken}>
       {children}

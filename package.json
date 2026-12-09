@@ -8,24 +8,27 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@expo/webpack-config": "^18.0.1",
     "@mapado/image-url-builder": "^2.0.2",
-    "@types/react": "~18.0.27",
-    "expo": "~48.0.6",
-    "expo-auth-session": "~4.0.3",
-    "expo-random": "~13.1.1",
-    "expo-splash-screen": "~0.18.1",
-    "expo-status-bar": "~1.4.4",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "react-native": "0.71.3",
+    "@types/react": "~19.3.0",
+    "expo": "~58.1.1",
+    "expo-auth-session": "~58.0.20",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.5",
+    "expo-web-browser": "~58.1.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
     "react-native-dotenv": "^3.4.8",
-    "react-native-web": "~0.18.10",
-    "rest-client-sdk": "^7.0.0-rc.7",
-    "typescript": "^4.9.4"
+    "react-native-web": "^0.21.4",
+    "typescript": "~6.0.3"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.8"
+    }
+  }
 }
